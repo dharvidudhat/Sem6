@@ -1,0 +1,58 @@
+Worked for 1m 3s
+
+હા, હવે project માં આ પ્રમાણે ફેરફાર કર્યા છે. 😊
+
+નવા ZIP માં શું બદલ્યું છે?
+
+1. Common Design – Master Page
+
+Header અને Navigation
+
+Footer
+
+Common CSS
+
+Teal Blue Theme
+
+
+આ બધું Site.Master અને Styles/site.css માં રાખ્યું છે. એટલે દરેક પેજમાં અલગ CSS લખવાની જરૂર નહીં પડે.
+
+2. Database – LocalDB (.mdf)
+
+હવે SQL Server Express LocalDB વાપર્યું છે.
+
+Database નું નામ HariOmMedical.mdf રહેશે.
+
+File App_Data ફોલ્ડરમાં બનશે.
+
+Visual Studio માંથી જ Database Setup કરી શકશો.
+
+
+એક જરૂરી વાત: આ ZIP માં તૈયાર .mdf બાઈનરી ફાઇલ નથી. તમારા કમ્પ્યુટરના LocalDB દ્વારા Visual Studio માં પહેલી વાર Setup કરતાં અસલી .mdf ફાઇલ આપમેળે બનશે.
+
+નવો ZIP ડાઉનલોડ કરો
+
+Download HARI OM MEDICAL – Master Page + LocalDB
+
+Run કરવાની રીત
+
+1. ZIP Extract કરો.
+
+
+2. Visual Studio 2013 માં HariOmMedical.sln ખોલો.
+
+
+3. F5 દબાવો.
+
+
+4. DatabaseSetup.aspx ખોલો.
+
+
+5. Create LocalDB Database પર ક્લિક કરો.
+
+
+6. ત્યારબાદ AdminSetup.aspx ખોલીને Admin બનાવો.
+
+
+
+આ માટે તમારા કમ્પ્યુટરમાં SQL Server Express LocalDB v11.0 ઇન્સ્ટોલ હોવું જરૂરી છે.
